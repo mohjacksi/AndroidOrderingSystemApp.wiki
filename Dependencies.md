@@ -1,4 +1,4 @@
-Dependencies:
+This project use:
 1. AndroidX.
 2. Android Architecture Component (Room Database, ViewModel and LiveData).
 3. [Firebase ](www.firebase.com)(Auth and Realtime Database).
