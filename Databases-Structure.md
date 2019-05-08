@@ -26,7 +26,7 @@ after that to change the order state to be delivered when the user receive the i
 
 
 
-`{
+```{
   "admin" : "+9647501234567", // admin of restorant application
   "orders" : { // orders node
     "auto_generated_order_id" : { // every time user send order, it will get a uniq id
@@ -52,7 +52,5 @@ after that to change the order state to be delivered when the user receive the i
       }
     }
   }
-}
-
-`
+}```
 
