@@ -36,7 +36,7 @@ after that to change the order state to be delivered when the user receive the i
       "orders" : { // items orderd in this order
         "item name or Id" : count,
         "another item name or Id" : count,
-        }
+      }
     }
   },
   "users" : {
@@ -48,7 +48,7 @@ after that to change the order state to be delivered when the user receive the i
           "orders" : { // items orderd in this order
             "item name or Id" : count,
             "another item name or Id" : count,
-            }
+          }
         }
       }
     }
