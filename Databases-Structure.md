@@ -23,17 +23,14 @@ after that to change the order state to be delivered when the user receive the i
 > Store and sync data with our NoSQL cloud database. Data is synced across all clients in realtime, and remains available when your app goes offline.
 > The Firebase Realtime Database is a cloud-hosted database. Data is stored as JSON and synchronized in realtime to every connected client. When you build cross-platform apps with our iOS, Android, and JavaScript SDKs, all of your clients share one Realtime Database instance and automatically receive updates with the newest data.
 
-
-
-
 ```
 {
-  "admin" : "+9647501234567", // admin of restorant application
+  "admin" : "+9647501234567", // admin of restaurant application
   "orders" : { // orders node
-    "auto_generated_order_id" : { // every time user send order, it will get a uniq id
-      "location" : "Zakho", // user location enterd for this order
-      "auto_generated_order_id" : "-Lckx_Uh31o2_vjB10h4", // same order id
-      "orders" : { // items orderd in this order
+    "auto_generated_order_id" : { // every time user send order, it will get a uniqe id
+      "location" : "Zakho", // user location entered for this order
+      "orderId" : "auto_generated_order_id", // same order id
+      "orders" : { // items ordered in this order
         "item name or Id" : count,
         "another item name or Id" : count,
       }
@@ -43,9 +40,9 @@ after that to change the order state to be delivered when the user receive the i
     "user_id" : {
       "orders" : {
         "auto_generated_order_id" : {
-          "location" : "Zakho", // user location enterd for this order
-          "auto_generated_order_id" : "-Lckx_Uh31o2_vjB10h4", // same order id
-          "orders" : { // items orderd in this order
+          "location" : "Zakho", // user location entered for this order
+          "orderId" : "auto_generated_order_id", // same order id
+          "orders" : { // items ordered in this order
             "item name or Id" : count,
             "another item name or Id" : count,
           }
