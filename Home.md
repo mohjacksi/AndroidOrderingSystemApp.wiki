@@ -6,3 +6,4 @@ This application designed to meet the request of restaurants and markets owners 
 
 * [AndroidOrderingSystemAppOwner](https://github.com/mohjacksi/AndroidOrderingSystemAppOwner) is for getting the orders to the sales manager, and manage the orders until it's been delivered to the customer.
 
+This project is under **Apache License 2.0**
