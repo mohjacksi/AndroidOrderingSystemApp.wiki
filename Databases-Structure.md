@@ -8,7 +8,7 @@ The table structure of this database:
 
 | #  |  Column name | Type   | Description |
 | -- |  ----------- | ------ | ----------- |
-| 1  |  id          | int    | The primary key(autoGenerate) of the table|
+| 1  |  id          | int    | The primary key (autoGenerate) of the table|
 | 2  |  title       | String | Title of the item |
 | 3  |  description | String | The description of the item |
 | 4  |  count       | int    | Initialized with value of 0, when the user add item to cart it's been 1, then if he increased the count of the same item then this count will be incremented |
